@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdr-mcp-victor2026"
+version = "1.0.0"
+description = "CDR MCP server: AI 按毫米坐标画图，导出 SVG / CorelDRAW X4 可打开的 CDR version 14"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+cdr-mcp-victor2026 = "cdr_mcp_server:main"
+cdr-mcp = "cdr_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["cdr_mcp_server"]
